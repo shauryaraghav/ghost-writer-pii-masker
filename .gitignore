@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# AI Models
+*.bin
+*.onnx
+en_core_web_*
+
+# Python packages
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
